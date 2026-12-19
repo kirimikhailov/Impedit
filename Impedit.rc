@@ -1,0 +1,25 @@
+1 ICON "Impedit.ico"
+1 24 "Impedit.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x4
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "ProductName", "Impedit"
+      VALUE "FileDescription", "Impedit"
+      VALUE "InternalName", "Impedit"
+      VALUE "OriginalFilename", "Impedit.exe"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "ProductVersion", "1.0.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
